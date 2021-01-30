@@ -1,37 +1,31 @@
-**Demonstration Of Application Working**
+Java Doc
 
-1.Tweet Page
-
-<img width="960" alt="Tweetpage" src="https://user-images.githubusercontent.com/61173798/80152756-1c405c00-8571-11ea-9b9c-388b6beafbd0.PNG">
+URL to index page of java Doc -[http://csweb01.csueastbay.edu/~zj2583/doc/](http://csweb01.csueastbay.edu/~zj2583/doc/)
 
 
-2.Create Tweet
-
-<img width="960" alt="sharesend" src="https://user-images.githubusercontent.com/61173798/80152882-5873bc80-8571-11ea-9f86-2a195e702a3c.PNG">
-
-3.Share on timeline
-<img width="960" alt="share1" src="https://user-images.githubusercontent.com/61173798/80152905-64f81500-8571-11ea-81ca-f150e08cbc0c.PNG">
+The document is attached in repository as "doc"
 
 
-<img width="778" alt="postedonfb" src="https://user-images.githubusercontent.com/61173798/80152933-72ad9a80-8571-11ea-897e-616dbb4d9d3b.PNG">
+Java Classes Used 
+
+1.FBTweetServlet
+
+<img width="960" alt="FBtweetServlet" src="https://user-images.githubusercontent.com/61173798/80157516-367f3780-857b-11ea-9aa5-70b946fce966.PNG">
 
 
-4.Send Direct Message
-
-<img width="425" alt="msgshare" src="https://user-images.githubusercontent.com/61173798/80152972-86f19780-8571-11ea-95cf-55a7caef4c98.PNG">
-
-<img width="393" alt="messagechat" src="https://user-images.githubusercontent.com/61173798/80152996-8f49d280-8571-11ea-82e9-e46ea702648d.PNG">
+Method used inside FbTweetServlet
 
 
-5. View My Tweets
-
-<img width="960" alt="viewmytweet" src="https://user-images.githubusercontent.com/61173798/80153023-9e308500-8571-11ea-8529-2312fc7d14f5.PNG">
-
-6. Top 10 tweets with more number of count
-
-<img width="960" alt="top10tweets" src="https://user-images.githubusercontent.com/61173798/80153516-8b6a8000-8572-11ea-8512-69ade14e5389.PNG">
+<img width="960" alt="fbtweetmethod" src="https://user-images.githubusercontent.com/61173798/80157623-73e3c500-857b-11ea-8cdb-f41c5a38df68.PNG">
 
 
-7. Friend's Tweet Page
+2.GaeStoreServlet
 
-<img width="960" alt="friendstweet" src="https://user-images.githubusercontent.com/61173798/80153567-a210d700-8572-11ea-8dc4-e5e7ae81c104.PNG">
+<img width="960" alt="GaeStoreServlet" src="https://user-images.githubusercontent.com/61173798/80157833-e3f24b00-857b-11ea-9349-6f4a2750d8fd.PNG">
+
+
+Method used inside GaeStoreServlet
+
+
+<img width="960" alt="gaemethod" src="https://user-images.githubusercontent.com/61173798/80157863-fb313880-857b-11ea-9ec6-261055e753e9.PNG">
+
